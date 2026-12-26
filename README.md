@@ -43,7 +43,7 @@ The dataset contains 38 classes covering different plant species, healthy leaves
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Plant-Disease-Detection.git
+git clone https://github.com/Ayushi810/Plant-Disease-Detection.git
 ```
 
 ### 2. Navigate to the project folder
